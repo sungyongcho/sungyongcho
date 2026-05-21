@@ -1,26 +1,29 @@
 # Sungyong Cho
 
-Software Engineer · AI/ML & Systems
+Software Engineer - AI/ML Infrastructure & Backend Systems
 
-Production experience in reinforcement learning (AlphaZero, DQN, SEED RL), ML infrastructure (gRPC, TensorFlow Serving, Ray), and cloud deployment (GCP, Docker, Kubernetes). Previously at [InstaDeep](https://www.instadeep.com/) (AI/RL) and [Prophesee](https://www.prophesee.ai/) (computer vision). 42 Paris alumni — ranked top 0.1% worldwide.
+I build ML systems, backend infrastructure, and production-style AI applications across Python, C/C++, TypeScript, gRPC, TensorFlow Serving, Ray, Docker, Kubernetes, and GCP. Previously at [InstaDeep](https://www.instadeep.com/) working on AI/RL infrastructure and [Prophesee](https://www.prophesee.ai/) working on computer-vision rendering systems. 42 Paris alumnus, ranked top 0.1% worldwide.
 
 ### Highlight Projects
 
-**[Gomoku](https://github.com/sungyongcho/gomoku)** · [Play live](https://sungyongcho.com/gomoku)
-AlphaZero self-play agent (PyTorch + MCTS) and C++ minimax engine with alpha-beta/PVS, deployed on GCP with real-time WebSocket gameplay. 42K+ lines across Python, C++, and TypeScript.
+**[Gomoku](https://github.com/sungyongcho/gomoku)** · [Play live](https://sungyongcho.com/gomoku)  
+Production-style AI system with an AlphaZero self-play agent (PyTorch + MCTS), C++ minimax engine with alpha-beta/PVS, FastAPI/WebSocket gameplay, and GCP deployment. 42K+ lines across Python, C++, and TypeScript.
 
-**[Learn2Slither](https://github.com/sungyongcho/Learn2Slither)**
-DQN agent that learns Snake from scratch — 24-dim relative state encoding, BFS-based trap detection, multi-signal reward shaping.
+**[ft_services](https://github.com/sungyongcho/ft_services)**  
+Kubernetes service deployment with Minikube, MetalLB, Nginx TLS reverse proxy, WordPress/MySQL, phpMyAdmin, FTPS, Grafana, InfluxDB, and Telegraf.
 
-**[multilayer-perceptron](https://github.com/sungyongcho/multilayer-perceptron)**
-Neural network from scratch in NumPy — manual backpropagation, four optimizers (SGD/Adam/Adagrad/RMSProp), He init, early stopping.
+**[webserv](https://github.com/sungyongcho/webserv)**  
+RFC 7230-compliant HTTP/1.1 server in C++98 with non-blocking I/O multiplexing, CGI execution, request parsing, and Nginx-style configuration.
 
-**[webserv](https://github.com/sungyongcho/webserv)**
-RFC 7230-compliant HTTP/1.1 server in C++98 — non-blocking I/O multiplexing, CGI, Nginx-style config.
+**[multilayer-perceptron](https://github.com/sungyongcho/multilayer-perceptron)**  
+Neural network from scratch in NumPy with manual backpropagation, four optimizers (SGD/Adam/Adagrad/RMSProp), He initialization, early stopping, and evaluation tooling.
+
+**[Learn2Slither](https://github.com/sungyongcho/Learn2Slither)**  
+DQN agent that learns Snake from scratch with 24-dimensional relative state encoding, BFS-based trap detection, and multi-signal reward shaping.
 
 ### Stack
 
-Python, C/C++, TypeScript, OCaml · PyTorch, TensorFlow, NumPy, Ray · Docker, Kubernetes, GCP, AWS · gRPC, WebSocket, pybind11
+Python, C/C++, TypeScript · PyTorch, TensorFlow, NumPy, Ray · Docker, Kubernetes, GCP · gRPC, WebSocket, PostgreSQL, pybind11
 
 ### Links
 
