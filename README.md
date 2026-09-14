@@ -1,30 +1,49 @@
 # Sungyong Cho
 
-Software Engineer - AI/ML Infrastructure & Backend Systems
+**Software Engineer — Applied AI & ML Infrastructure**
 
-I build ML systems, backend infrastructure, and production-style AI applications across Python, C/C++, TypeScript, gRPC, TensorFlow Serving, Ray, Docker, Kubernetes, and GCP. Previously at [InstaDeep](https://www.instadeep.com/) working on AI/RL infrastructure and [Prophesee](https://www.prophesee.ai/) working on computer-vision rendering systems. 42 Paris alumnus, ranked top 0.1% worldwide.
+I build and deploy AI applications and the software around them.
 
-### Highlight Projects
+My work spans model serving, distributed training, retrieval-augmented generation, and backend systems. Previously, I worked on reinforcement-learning infrastructure as an AI Software Engineering Intern at [InstaDeep](https://www.instadeep.com/) and computer-vision rendering pipelines as a Software Engineering Intern at [Prophesee](https://www.prophesee.ai/). I studied software engineering at 42 Paris.
 
-**[Gomoku](https://github.com/sungyongcho/gomoku)** · [Play live](https://sungyongcho.com/gomoku)  
-Production-style AI system with an AlphaZero self-play agent (PyTorch + MCTS), C++ minimax engine with alpha-beta/PVS, FastAPI/WebSocket gameplay, and GCP deployment. 42K+ lines across Python, C++, and TypeScript.
+## Selected projects
 
-**[ft_services](https://github.com/sungyongcho/ft_services)**  
-Kubernetes service deployment with Minikube, MetalLB, Nginx TLS reverse proxy, WordPress/MySQL, phpMyAdmin, FTPS, Grafana, InfluxDB, and Telegraf.
+### [DocReview RAG](https://github.com/sungyongcho/docreview-rag) · [Live demo](https://sungyongcho.com/docreview-rag/)
 
-**[webserv](https://github.com/sungyongcho/webserv)**  
-RFC 7230-compliant HTTP/1.1 server in C++98 with non-blocking I/O multiplexing, CGI execution, request parsing, and Nginx-style configuration.
+A deployed bilingual question-answering service for SEC 10-K and Korean DART filings.
 
-**[multilayer-perceptron](https://github.com/sungyongcho/multilayer-perceptron)**  
-Neural network from scratch in NumPy with manual backpropagation, four optimizers (SGD/Adam/Adagrad/RMSProp), He initialization, early stopping, and evaluation tooling.
+- PostgreSQL/pgvector hybrid retrieval with source-linked answers and source-span citation checks.
+- Retrieval evaluation and ablation runs, with token and cost limits for model calls.
+- FastAPI streaming backend and a Next.js interface.
 
-**[Learn2Slither](https://github.com/sungyongcho/Learn2Slither)**  
-DQN agent that learns Snake from scratch with 24-dimensional relative state encoding, BFS-based trap detection, and multi-signal reward shaping.
+### [Gomoku](https://github.com/sungyongcho/gomoku) · [Play](https://sungyongcho.com/gomoku)
 
-### Stack
+A playable AI game with two distinct engines and a distributed training pipeline.
 
-Python, C/C++, TypeScript · PyTorch, TensorFlow, NumPy, Ray · Docker, Kubernetes, GCP · gRPC, WebSocket, PostgreSQL, pybind11
+- AlphaZero-style PyTorch self-play and arena evaluation, distributed with Ray and accelerated with C++ MCTS through pybind11.
+- A separate C++ Minimax engine with alpha-beta pruning, principal variation search, and transposition tables.
+- Nuxt and WebSocket gameplay, deployed on Google Cloud with Docker and Cloudflare Workers routing.
 
-### Links
+## Systems foundations
 
-[sungyongcho.com](https://sungyongcho.com) · [LinkedIn](https://www.linkedin.com/in/sungyongcho/) · here@sungyongcho.com
+- [webserv](https://github.com/sungyongcho/webserv) — C++98 HTTP/1.1 server with non-blocking I/O, poll/kqueue multiplexing, and CGI execution.
+- [cloud-1](https://github.com/sungyongcho/cloud-1) — Linux deployment with Ansible, Docker Compose, Nginx TLS, and persistent database storage.
+- [ft_services](https://github.com/sungyongcho/ft_services) — Multi-service Kubernetes lab with health checks and Grafana-based monitoring.
+- [kfs](https://github.com/sungyongcho/kfs) — Bootable x86 kernel with interrupt handling, a minimal libc, and a QEMU build workflow.
+
+## Technologies
+
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, C++, TypeScript, SQL |
+| AI & ML Systems | PyTorch, TensorFlow Serving, Ray, RAG, Retrieval Evaluation |
+| Backend & Data | FastAPI, gRPC, Protobuf, PostgreSQL, pgvector, SQLite |
+| Cloud & Infrastructure | AWS, Google Cloud (GCP), Docker, Kubernetes, Linux, Cloudflare Workers |
+| Tooling & Delivery | MCP, GitHub Actions, pytest |
+| Web | Next.js, Nuxt, WebSocket |
+
+## Connect
+
+Based in Paris, France. Open to software engineering, applied AI, ML infrastructure, and backend opportunities in Paris and Île-de-France.
+
+[Portfolio](https://sungyongcho.com/projects/) · [Resume](https://sungyongcho.com/resume/) · [LinkedIn](https://www.linkedin.com/in/sungyongcho/) · [Email](mailto:here@sungyongcho.com)
