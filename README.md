@@ -22,7 +22,7 @@ A playable AI game with two distinct engines and a distributed training pipeline
 
 - AlphaZero-style PyTorch self-play and arena evaluation, distributed with Ray and accelerated with C++ MCTS through pybind11.
 - A separate C++ Minimax engine with alpha-beta pruning, principal variation search, and transposition tables.
-- Nuxt and WebSocket gameplay, deployed on Google Cloud with Docker and Cloudflare Workers routing.
+- TypeScript web interface with WebSocket gameplay, deployed on Google Cloud with Docker and Cloudflare Workers routing.
 
 ## Systems foundations
 
@@ -37,13 +37,13 @@ A playable AI game with two distinct engines and a distributed training pipeline
 | --- | --- |
 | Programming | Python, C++, TypeScript, SQL |
 | AI & ML Systems | PyTorch, TensorFlow Serving, Ray, RAG, Retrieval Evaluation |
-| Backend & Data | FastAPI, gRPC, Protobuf, PostgreSQL, pgvector, SQLite |
-| Cloud & Infrastructure | AWS, Google Cloud (GCP), Docker, Kubernetes, Linux, Cloudflare Workers |
-| Tooling & Delivery | MCP, GitHub Actions, pytest |
-| Web | Next.js, Nuxt, WebSocket |
+| Backend & Data | FastAPI, gRPC, Protobuf, PostgreSQL, pgvector, Spark |
+| Cloud & Infrastructure | AWS, Google Cloud (GCP), Docker, Kubernetes, Linux |
+| Tooling & Delivery | Claude Code, Codex, ChatGPT, MCP, GitHub Actions |
+| Web | Next.js, WebSocket |
 
 ## Connect
 
-Based in Paris, France. Open to software engineering, applied AI, ML infrastructure, and backend opportunities in Paris and Île-de-France.
+Based in Paris, France. Open to software engineering, applied AI, ML infrastructure, and backend opportunities in France and across Europe.
 
 [Portfolio](https://sungyongcho.com/projects/) · [Resume](https://sungyongcho.com/resume/) · [LinkedIn](https://www.linkedin.com/in/sungyongcho/) · [Email](mailto:here@sungyongcho.com)
