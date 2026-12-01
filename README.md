@@ -8,6 +8,15 @@ My work spans model serving, distributed training, retrieval-augmented generatio
 
 ## Selected projects
 
+### [Gomoku](https://github.com/sungyongcho/gomoku) · [Play](https://sungyongcho.com/gomoku)
+
+A playable Gomoku with two AI engines, built as a two-person 42 project with [Woolim Park](https://github.com/woolimi).
+
+- Built a Ray-distributed AlphaZero-style PyTorch training pipeline (one L4 GPU head, up to ten 8-vCPU workers on GCP) and trained the served model from scratch across 222 iterations with 40-game arena promotion gates (89 promotions in 113 evaluations); a C++/pybind11 MCTS extension ran 13x faster in an isolated search benchmark.
+- Diagnosed a double-three rules bug mid-training in the C++ core, fixed it with regression tests, purged the replay buffer and resumed from checkpoint; structured the pipeline as a scikit-build-core/CMake package with 237 pytest functions including C++/Python parity tests.
+- Built a separate C++ Minimax search engine (alpha-beta pruning, transposition table, killer moves and iterative deepening within the project's 0.5 s average move-time limit), plus a PVS hard mode whose evaluation I designed and Woolim implemented.
+- Wrote the C++ (libwebsockets) and FastAPI WebSocket servers, technical docs and interactive diagrams, and deployed both engines with Docker (AlphaZero on Google Cloud, Minimax on Oracle Cloud) behind Cloudflare Workers routing; the game UI is Woolim's.
+
 ### [Second Brain](https://github.com/sungyongcho/second-brain)
 
 Local-first, governed cross-agent memory. One binary keeps an Obsidian-compatible Markdown vault in Git, indexes it in SQLite, and serves coding agents over MCP.
@@ -16,14 +25,6 @@ Local-first, governed cross-agent memory. One binary keeps an Obsidian-compatibl
 - Single-writer core with schema checks, one Git commit per turn, and human-gated approval diffs in a terminal or a non-terminal loopback viewer.
 - Two-stage retrieval (BM25 + Personalized PageRank over wikilinks) and sub-10 ms index-only session hooks.
 - I own the architecture, governance and verification gates (500+ tests on Linux and macOS, 30-question retrieval set, latency gate); coding agents implemented the Rust codebase under my direction.
-
-### French Study · [Live demo](https://sungyongcho.com/french-study/demo)
-
-A personal French-learning app (student and teacher views). The public demo runs the real interface on invented data and walks through the architecture.
-
-- Turns weekly homework, class notes and highlighted words into day-by-day plans, drills and voiced vocabulary.
-- Keeps the LLM strictly to drafting: server-side Python checks validate every draft and nothing is saved until I confirm.
-- Built with Next.js/TypeScript, Supabase Postgres with row-level security, Cloudflare Workers + R2 signed access, and Python automation on Oracle Cloud (1,100+ automated tests).
 
 ### [DocReview RAG](https://github.com/sungyongcho/docreview-rag) · [Live demo](https://sungyongcho.com/docreview-rag/)
 
@@ -34,14 +35,13 @@ A deployed bilingual question-answering service for SEC 10-K and Korean DART fil
 - A tool-calling agent loop on the OpenAI API that answers only with checked citations, under iteration, token and cost budgets.
 - FastAPI streaming backend and a Next.js interface.
 
-### [Gomoku](https://github.com/sungyongcho/gomoku) · [Play](https://sungyongcho.com/gomoku)
+### French Study · [Live demo](https://sungyongcho.com/french-study/demo)
 
-A playable Gomoku with two AI engines, built as a two-person 42 project with [Woolim Park](https://github.com/woolimi).
+A personal French-learning app (student and teacher views). The public demo runs the real interface on invented data and walks through the architecture.
 
-- AlphaZero-style PyTorch self-play and arena evaluation, distributed with Ray and accelerated with C++ MCTS through pybind11.
-- A separate C++ Minimax engine (alpha-beta, transposition table, killer moves, iterative deepening) that meets the project's 0.5 s average move-time limit, plus a PVS hard mode.
-- C++ and FastAPI WebSocket servers; both engines run in Docker behind a Cloudflare Worker (AlphaZero on Google Cloud, Minimax on Oracle Cloud).
-- I designed the hard-mode evaluation, which Woolim mostly implemented; the game UI is Woolim's.
+- Turns weekly homework, class notes and highlighted words into day-by-day plans, drills and voiced vocabulary.
+- Keeps the LLM strictly to drafting: server-side Python checks validate every draft and nothing is saved until I confirm.
+- Built with Next.js/TypeScript, Supabase Postgres with row-level security, Cloudflare Workers + R2 signed access, and Python automation on Oracle Cloud (1,100+ automated tests).
 
 ## Open-source contributions
 
