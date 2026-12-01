@@ -15,7 +15,7 @@ A playable Gomoku with two AI engines, built as a two-person 42 project with [Wo
 - Built a Ray-distributed AlphaZero-style PyTorch training pipeline (one L4 GPU head, up to ten 8-vCPU workers on GCP) and trained the served model from scratch across 222 iterations with 40-game arena promotion gates (89 promotions in 113 evaluations); a C++/pybind11 MCTS extension ran 13x faster in an isolated search benchmark.
 - Diagnosed a double-three rules bug mid-training in the C++ core, fixed it with regression tests, purged the replay buffer and resumed from checkpoint; structured the pipeline as a scikit-build-core/CMake package with 237 pytest functions including C++/Python parity tests.
 - Built a separate C++ Minimax search engine (alpha-beta pruning, transposition table, killer moves and iterative deepening within the project's 0.5 s average move-time limit), plus a PVS hard mode whose evaluation I designed and Woolim implemented.
-- Wrote the C++ (libwebsockets) and FastAPI WebSocket servers, technical docs and interactive diagrams, and deployed both engines with Docker (AlphaZero on Google Cloud, Minimax on Oracle Cloud) behind Cloudflare Workers routing; the game UI is Woolim's.
+- Wrote the C++ (libwebsockets) and FastAPI WebSocket servers, technical docs and interactive diagrams, and deployed both engines as Docker containers on separate Oracle Cloud Arm VMs behind Cloudflare Workers routing; the game UI is Woolim's.
 
 ### [Second Brain](https://github.com/sungyongcho/second-brain)
 
